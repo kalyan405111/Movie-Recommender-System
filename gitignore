@@ -1,1 +1,3 @@
-ven
+*.pkl
+__pycache__/
+.venv/
